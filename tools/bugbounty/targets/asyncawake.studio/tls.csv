@@ -1,6 +1,6 @@
 URI,Cert Subject,Cert Issuer,Not Before,Not After,Days Until Expiry
 api.asyncawake.studio,N/A,N/A,N/A,N/A,N/A
-asyncawake.studio,CN = asyncawake.studio,C = US; O = Let's Encrypt; CN = YR1,Oct 20 16:36:20 2026 GMT,Jan 18 16:36:19 2027 GMT,40
+asyncawake.studio,CN = asyncawake.studio,C = US; O = Let's Encrypt; CN = YR1,Oct 20 16:36:20 2026 GMT,Jan 18 16:36:19 2027 GMT,39
 sftp.asyncawake.studio,N/A,N/A,N/A,N/A,N/A
 todo.asyncawake.studio,N/A,N/A,N/A,N/A,N/A
 verify.asyncawake.studio,N/A,N/A,N/A,N/A,N/A
