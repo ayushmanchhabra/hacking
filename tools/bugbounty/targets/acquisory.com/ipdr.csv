@@ -1,11 +1,19 @@
 IP,HOSTNAME,CITY,REGION,COUNTRY,LOC,ORG,POSTAL,TIMEZONE,README,ANYCAST
 "170.178.144.136","170.178.144.136.customer.chinetworks.com","Chicago","Illinois","US","41.8500,-87.6500","AS18590 Chi Networks","60608","America/Chicago","https://ipinfo.io/missingauth",false
 "204.80.91.10","mail04.chinetworks.com","Wheaton","Illinois","US","41.8661,-88.1070","AS18590 Chi Networks","60187","America/Chicago","https://ipinfo.io/missingauth",false
-"2603:1036:308:2817::2","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
-"2603:1036:308:281b::2","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
-"2603:1036:308:2834::2","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
-"2603:1036:308:2835::2","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
-"52.96.113.178","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
-"52.96.119.98","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
-"52.96.164.226","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
-"52.96.166.82","NA","Moses Lake","Washington","US","47.1301,-119.2781","AS8075 Microsoft Corporation","98837","America/Los_Angeles","https://ipinfo.io/missingauth",false
+"2603:1036:306:1804::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"2603:1036:306:1811::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"2603:1036:306:1813::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"2603:1036:306:1818::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"2603:1036:306:184c::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"2603:1036:306:200b::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"2603:1036:306:200e::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"2603:1036:306:202f::2","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"40.99.165.34","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"40.99.165.50","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"40.99.170.18","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"40.99.172.146","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"40.99.253.50","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"40.99.253.82","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"52.96.229.242","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
+"52.96.93.178","NA","Cheyenne","Wyoming","US","41.1400,-104.8203","AS8075 Microsoft Corporation","82001","America/Denver","https://ipinfo.io/missingauth",false
