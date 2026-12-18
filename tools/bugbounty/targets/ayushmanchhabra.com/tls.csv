@@ -1,5 +1,5 @@
 URI,Cert Subject,Cert Issuer,Not Before,Not After,Days Until Expiry
-ayushmanchhabra.com,CN = ayushmanchhabra.com,C = US; O = Let's Encrypt; CN = YR1,Dec 16 14:26:18 2026 GMT,Mar 16 14:26:17 2027 GMT,89
+ayushmanchhabra.com,CN = ayushmanchhabra.com,C = US; O = Let's Encrypt; CN = YR1,Dec 16 14:26:18 2026 GMT,Mar 16 14:26:17 2027 GMT,88
 notes.ayushmanchhabra.com,N/A,N/A,N/A,N/A,N/A
 ottermap-task.ayushmanchhabra.com,N/A,N/A,N/A,N/A,N/A
 resume.ayushmanchhabra.com,N/A,N/A,N/A,N/A,N/A
