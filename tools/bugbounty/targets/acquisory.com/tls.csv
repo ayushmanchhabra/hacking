@@ -1,6 +1,6 @@
 URI,Cert Subject,Cert Issuer,Not Before,Not After,Days Until Expiry
-acquisory.com,CN = acquisory.com,C = US; O = Let's Encrypt; CN = YR2,Dec 12 05:04:21 2026 GMT,Mar 12 05:04:20 2027 GMT,83
+acquisory.com,CN = acquisory.com,C = US; O = Let's Encrypt; CN = YR2,Dec 12 05:04:21 2026 GMT,Mar 12 05:04:20 2027 GMT,82
 contact-management.acquisory.com,N/A,N/A,N/A,N/A,N/A
 mail.acquisory.com,N/A,N/A,N/A,N/A,N/A
-webmail.acquisory.com,C = US; ST = Washington; L = Redmond; O = Microsoft Corporation; CN = outlook.com,C = US; O = DigiCert Inc; CN = DigiCert Global G2 TLS RSA SHA256 2020 CA1,Dec 16 00:00:00 2026 GMT,Jul 2 23:59:59 2027 GMT,195
+webmail.acquisory.com,C = US; ST = Washington; L = Redmond; O = Microsoft Corporation; CN = outlook.com,C = US; O = DigiCert Inc; CN = DigiCert Global G2 TLS RSA SHA256 2020 CA1,Oct 13 00:00:00 2026 GMT,Apr 29 23:59:59 2027 GMT,130
 wwwv.acquisory.com,N/A,N/A,N/A,N/A,N/A
