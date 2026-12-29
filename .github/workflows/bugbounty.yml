@@ -69,6 +69,7 @@ jobs:
             acquisory.com \
             asyncawake.studio \
             ayushmanchhabra.com \
+            louisvuitton.com \
             vaultfol.io; do
             echo "::group::scan $domain"
             # port.sh needs root for killchain's raw sockets; preserve PATH so
